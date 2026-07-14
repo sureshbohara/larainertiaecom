@@ -1,0 +1,22 @@
+npm run build
+composer install --optimize-autoloader --no-dev
+
+
+/public_html/.
+/home/username/
+ ├── caroline-fragrances/      <-- All Laravel core files (app, config, routes, etc.)
+ │    ├── app/
+ │    ├── config/
+ │    ├── resources/
+ │    └── ...
+ └── public_html/               <-- ONLY the contents of the Laravel 'public' folder
+      ├── index.php
+      ├── .htaccess
+      └── build/               <-- Your compiled React/Vite assets
+
+
+
+   public_html/index.php.
+
+   require __DIR__.'/../caroline-fragrances/vendor/autoload.php';
+$app = require_once __DIR__.'/../caroline-fragrances/bootstrap/app.php';

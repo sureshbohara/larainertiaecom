@@ -1,0 +1,70 @@
+
+.auth-modal {
+  background-color: var(--bg-white);
+  border-radius: 0px;
+  box-shadow: var(--shadow-lg);
+  padding: var(--space-lg);
+  transition: var(--transition);
+  border: 1px solid var(--border-color);
+}
+
+.modal-header {
+  border-bottom: 1px solid var(--border-color);
+  padding-bottom: var(--space-md);
+  margin-bottom: var(--space-md);
+}
+
+.modal-title {
+  font-size: var(--font-size-xl);
+  font-weight: var(--font-weight-bold);
+  color: var(--text-primary);
+}
+
+.modal-body {
+  font-size: var(--font-size-base);
+  color: var(--text-secondary);
+}
+
+.modal-body form .form-label {
+  font-weight: var(--font-weight-medium);
+  color: var(--text-secondary);
+  margin-bottom: var(--space-xxs);
+}
+
+.modal-body form .form-control {
+  border-radius: var(--radius-md);
+  border: 1px solid var(--border-color);
+  padding: var(--space-sm);
+  font-size: var(--font-size-base);
+  transition: var(--transition);
+}
+
+.modal-body form .form-control:focus {
+  outline: none;
+  border-color: var(--primary-color);
+  box-shadow: 0 0 0 3px rgba(25, 135, 84, 0.2); 
+}
+
+.modal-body form .btn {
+  width: 100%;
+  padding: var(--space-sm);
+  font-size: var(--font-size-base);
+  border-radius: var(--radius-md);
+  font-weight: var(--font-weight-medium);
+  transition: var(--transition);
+}
+
+.modal-body form .btn-primary {
+  background-color: var(--primary-color);
+  border: none;
+  color: #fff;
+}
+
+.modal-body form .btn-primary:hover {
+  background-color: var(--secondary-color);
+}
+
+
+.modal-body form .mb-3 {
+  margin-bottom: var(--space-md);
+}
